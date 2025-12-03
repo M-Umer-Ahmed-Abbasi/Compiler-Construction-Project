@@ -1,0 +1,1 @@
+VM Initialized\nCALL fact args=[5]\nRET fact val=120\n
